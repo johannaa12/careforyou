@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareForYou - approachable healthcare information and appointment requests.">
+  <title>CareForYou | Care made easier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="container topbar"><span>✦ Your wellbeing matters</span><span>Public access · No account needed</span></div></div>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="CareForYou home"><span class="brand-mark">✚</span><span>Care<span>ForYou</span><small>HEALTH & WELLNESS</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#services">Services</a><a class="nav-link" href="/dashboard.html">Dashboard</a>
+        <a class="nav-link" href="#appointment">Appointment</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#appointment">Book a visit <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> CARE THAT STARTS WITH YOU</div>
+          <h1>Good health.<br><em>Better days.</em></h1>
+          <p class="hero-lead">A simpler way to explore health services and request an appointment. Friendly care information, all in one place.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#appointment">Request an appointment <span>→</span></a><a class="text-link" href="#services">Explore services <span>↗</span></a></div>
+          <div class="trust-row"><div class="avatar-stack"><i>✚</i><i>♡</i><i>+</i></div><p><strong>Care made accessible</strong><br><small>No sign-up required to browse</small></p></div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="art-blob"></div>
+          <div class="art-card main-card"><div class="card-top"><span class="mini-icon">✚</span><span class="live-dot">HERE FOR YOU</span></div><div class="medical-illustration"><div class="cross-big">✚</div><div class="heart">♡</div><div class="pulse-line">⌁ ───── ⌁</div></div><div class="art-caption"><strong>Your health journey</strong><span>One thoughtful step at a time</span></div></div>
+          <div class="floating-note note-one"><span>☀</span><div><strong>Feel informed</strong><small>Know your options</small></div></div>
+          <div class="floating-note note-two"><span>✓</span><div><strong>Easy requests</strong><small>Simple appointment form</small></div></div>
+          <div class="decor-dot dot-a"></div><div class="decor-dot dot-b"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 / 03</span><div class="hero-line"></div><span>HEALTHCARE, MADE SIMPLE</span></div>
+    </section>
+
+    <section class="quick-strip"><div class="container quick-grid"><div><span class="quick-icon">⌖</span><p><strong>Accessible information</strong><small>Explore services anytime</small></p></div><div><span class="quick-icon">♡</span><p><strong>People-first approach</strong><small>Clear and friendly guidance</small></p></div><div><span class="quick-icon">▣</span><p><strong>Easy appointment request</strong><small>Send a request in minutes</small></p></div></div></section>
+
+    <section class="section about-section" id="about"><div class="container about-grid">
+      <div class="about-visual reveal"><div class="about-shape"><div class="shape-cross">✚</div><div class="shape-ring"></div><span class="shape-label">CARE • WELLNESS • COMMUNITY</span></div><div class="experience-tag"><strong>Care</strong><span>starts here</span></div></div>
+      <div class="section-copy reveal"><div class="eyebrow">ABOUT CAREFORYOU</div><h2>Healthcare information that feels <em>easy.</em></h2><p>CareForYou is designed to make health-related information easier to find and appointment requests easier to send. Browse the website freely—no account is needed.</p><p>Our goal is to provide a clear starting point for people looking for services and guidance. For urgent or emergency concerns, contact local emergency services or visit the nearest appropriate facility.</p><a class="text-link" href="#contact">Get in touch <span>→</span></a></div>
+    </div></section>
+
+    <section class="section services-section" id="services"><div class="container">    <div class="section-heading reveal"><div><div class="eyebrow">WHAT WE OFFER</div><h2>Care for your <em>everyday.</em></h2></div><p>Explore the available service categories and choose what best fits your needs.</p></div><div class="service-grid" id="serviceGrid"><div class="service-skeleton"></div><div class="service-skeleton"></div><div class="service-skeleton"></div><div class="service-skeleton"></div></div><p class="service-status" id="serviceStatus" role="status" aria-live="polite"></p></div></section>
+
+    <section class="appointment-section" id="appointment"><div class="container appointment-grid">
+      <div class="appointment-copy reveal"><div class="eyebrow light-eyebrow">TAKE THE NEXT STEP</div><h2>Let's make time<br>for <em>your health.</em></h2><p>Send an appointment request using the form. Your request will be saved for the care team to review. Submission does not mean the appointment is confirmed.</p><div class="appointment-points"><span>✓ No account required</span><span>✓ Simple request form</span><span>✓ Clear confirmation message</span></div></div>
+      <form class="appointment-form reveal" id="appointmentForm"><div class="form-heading"><div><span class="form-kicker">APPOINTMENT REQUEST</span><h3>Book a visit</h3></div><span class="form-symbol">✚</span></div>
+        <div class="form-row"><label>Full name <input name="fullName" type="text" placeholder="Enter your full name" maxlength="120" required></label><label>Email address <input name="email" type="email" placeholder="you@example.com" maxlength="160" required></label></div>
+        <div class="form-row"><label>Phone number <input name="phone" type="tel" placeholder="09XX XXX XXXX" maxlength="30" required></label><label>Service<select name="serviceId" id="serviceSelect" required><option value="">Choose a service</option></select></label></div>
+        <div class="form-row"><label>Preferred date<input name="date" id="appointmentDate" type="date" required></label><label>Preferred time<select name="time" required><option value="">Choose a time</option><option value="08:00">8:00 AM</option><option value="09:00">9:00 AM</option><option value="10:00">10:00 AM</option><option value="13:00">1:00 PM</option><option value="14:00">2:00 PM</option><option value="15:00">3:00 PM</option></select></label></div>
+        <label>Additional notes <textarea name="notes" rows="3" placeholder="Share any helpful details (optional)" maxlength="1000"></textarea></label>
+        <button class="btn btn-primary submit-btn" type="submit">Send appointment request <span>→</span></button><p class="form-note">Your details are used to process this request. Avoid entering highly sensitive medical information.</p><div class="form-status" id="appointmentStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div></section>
+
+    <section class="section contact-section" id="contact"><div class="container contact-grid"><div class="section-copy reveal"><div class="eyebrow">WE'RE HERE TO HELP</div><h2>Have a question? <em>Talk to us.</em></h2><p>Send a general question or message using the form. Please do not use this form for emergencies or urgent medical concerns.</p><div class="contact-detail"><span>✉</span><div><small>EMAIL</small><strong>hello@careforyou.example</strong></div></div><div class="contact-detail"><span>⌖</span><div><small>LOCATION</small><strong>Update with your campus or clinic address</strong></div></div></div>
+      <form class="contact-form reveal" id="contactForm"><h3>Send us a message</h3><label>Your name<input name="fullName" placeholder="Your name" maxlength="120" required></label><label>Email address<input name="email" type="email" placeholder="you@example.com" maxlength="160" required></label><label>Subject<input name="subject" placeholder="What is this about?" maxlength="180" required></label><label>Message<textarea name="message" rows="4" placeholder="Write your message..." maxlength="3000" required></textarea></label><button class="btn btn-dark" type="submit">Send message <span>→</span></button><div class="form-status" id="contactStatus" role="status" aria-live="polite"></div></form>
+    </div></section>
+  </main>
+  <footer><div class="container footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">✚</span><span>Care<span>ForYou</span><small>HEALTH & WELLNESS</small></span></a><p>Making health information easier to access.</p><a href="#home" class="back-top">Back to top ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> CareForYou. All rights reserved.</span><span>Designed with care <b>♡</b></span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

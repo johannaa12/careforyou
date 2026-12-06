@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareForYou public service and appointment summary dashboard.">
+  <title>Dashboard | CareForYou</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page">
+  <header class="dashboard-header">
+    <div class="container dashboard-header-inner">
+      <a class="brand" href="/" aria-label="CareForYou home"><span class="brand-mark">✚</span><span>Care<span>ForYou</span><small>HEALTH & WELLNESS</small></span></a>
+      <nav class="dashboard-nav" aria-label="Dashboard sections">
+        <a class="dashboard-tab active" href="/dashboard.html">Dashboard</a>
+        <a class="dashboard-tab" href="#appointmentSummary">Appointments</a>
+        <a class="dashboard-tab" href="#serviceSummary">Services</a>
+      </nav>
+      <a class="dashboard-back" href="/">Back to website <span>↗</span></a>
+    </div>
+  </header>
+  <div class="dashboard-meta">
+    <div class="container dashboard-meta-inner">
+      <span class="dashboard-period">◷ &nbsp; All-time summary</span>
+      <span id="dashboardStatus" role="status" aria-live="polite">Loading summary...</span>
+    </div>
+  </div>
+  <main class="container dashboard-main">
+    <div class="dashboard-heading">
+      <div>
+        <div class="eyebrow">CAREFORYOU OVERVIEW</div>
+        <h1>Appointments</h1>
+        <p>Request volume and service overview.</p>
+      </div>
+      <button class="btn btn-primary" id="refreshDashboard" type="button">Refresh data <span>↻</span></button>
+    </div>
+    <section class="dashboard-grid" aria-label="Aggregate counts">
+      <article class="dashboard-card">
+        <span class="dashboard-card-icon">▣</span>
+        <p>Total appointment requests</p>
+        <strong id="totalAppointments">—</strong>
+      </article>
+      <article class="dashboard-card">
+        <span class="dashboard-card-icon">◷</span>
+        <p>Pending requests</p>
+        <strong id="pendingAppointments">—</strong>
+      </article>
+      <article class="dashboard-card">
+        <span class="dashboard-card-icon">✉</span>
+        <p>Contact messages</p>
+        <strong id="totalMessages">—</strong>
+      </article>
+      <article class="dashboard-card">
+        <span class="dashboard-card-icon">✚</span>
+        <p>Available services</p>
+        <strong id="totalServices">—</strong>
+      </article>
+    </section>
+    <section class="dashboard-analytics" aria-label="Appointment and service analytics">
+      <article class="appointment-summary dashboard-panel" id="appointmentSummary" aria-labelledby="appointmentSummaryTitle">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow">APPOINTMENT OVERVIEW</div>
+            <h2 id="appointmentSummaryTitle">Requests by status</h2>
+          </div>
+          <strong class="panel-total"><span id="appointmentBreakdownTotal">—</span><small> requests</small></strong>
+        </div>
+        <div class="status-list">
+          <div class="status-row">
+            <div class="status-row-heading"><span>Pending</span><strong id="pendingCount">—</strong><small id="pendingPercent">—</small></div>
+            <div class="summary-share-meter" id="pendingMeter" role="progressbar" aria-label="Pending requests" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="pendingBar"></span></div>
+          </div>
+          <div class="status-row">
+            <div class="status-row-heading"><span>Confirmed</span><strong id="confirmedCount">—</strong><small id="confirmedPercent">—</small></div>
+            <div class="summary-share-meter" id="confirmedMeter" role="progressbar" aria-label="Confirmed requests" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="confirmedBar"></span></div>
+          </div>
+          <div class="status-row">
+            <div class="status-row-heading"><span>Completed</span><strong id="completedCount">—</strong><small id="completedPercent">—</small></div>
+            <div class="summary-share-meter" id="completedMeter" role="progressbar" aria-label="Completed requests" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="completedBar"></span></div>
+          </div>
+          <div class="status-row">
+            <div class="status-row-heading"><span>Cancelled</span><strong id="cancelledCount">—</strong><small id="cancelledPercent">—</small></div>
+            <div class="summary-share-meter" id="cancelledMeter" role="progressbar" aria-label="Cancelled requests" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="cancelledBar"></span></div>
+          </div>
+        </div>
+      </article>
+      <aside class="dashboard-services dashboard-panel" id="serviceSummary" aria-labelledby="serviceSummaryTitle">
+        <div class="panel-heading">
+          <div>
+            <div class="eyebrow">CARE CATEGORIES</div>
+            <h2 id="serviceSummaryTitle">Services</h2>
+          </div>
+          <a class="panel-link" href="/#services">View all ↗</a>
+        </div>
+        <div id="dashboardServices" class="dashboard-service-list">
+          <p class="dashboard-service-status">Loading services...</p>
+        </div>
+        <p id="dashboardServicesStatus" class="dashboard-service-status" role="status" aria-live="polite"></p>
+      </aside>
+    </section>
+    <aside class="dashboard-privacy">
+      <strong>Public overview</strong>
+      <p>Appointment data is shown as totals only. Individual requests and contact message contents are not displayed.</p>
+    </aside>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
